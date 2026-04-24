@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Perucreto - SC Edition</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo-space"></div>
+            <h1>Dosificación de Concreto</h1>
+            <p>Resistencia (kg/cm²)</p>
+        </header>
+
+        <div class="resistencia-selector" id="resistenciaBtns">
+            <button class="btn-res" data-fck="100">100</button>
+            <button class="btn-res" data-fck="140">140</button>
+            <button class="btn-res" data-fck="175">175</button>
+            <button class="btn-res active" data-fck="210">210</button>
+            <button class="btn-res" data-fck="245">245</button>
+            <button class="btn-res" data-fck="280">280</button>
+            <button class="btn-res" data-fck="315">315</button>
+        </div>
+
+        <div class="input-card main-input">
+            <label>Volumen Total (m³)</label>
+            <input type="number" id="volumen" step="0.001" placeholder="0.000">
+        </div>
+
+        <div class="resultados-grid">
+            <div class="res-item">
+                <label>Cemento (kg)</label>
+                <input type="number" id="cemento" step="0.1" placeholder="0.0">
+            </div>
+            <div class="res-item">
+                <label>Agua (L)</label>
+                <input type="number" id="agua" step="0.1" placeholder="0.0">
+            </div>
+            <div class="res-item">
+                <label>Arena (kg)</label>
+                <input type="number" id="arena" step="0.1" placeholder="0.0">
+            </div>
+            <div class="res-item">
+                <label>Piedra (kg)</label>
+                <input type="number" id="piedra" step="0.1" placeholder="0.0">
+            </div>
+            <div class="res-item full">
+                <label>Aditivo (kg)</label>
+                <input type="number" id="aditivo" step="0.01" placeholder="0.00">
+            </div>
+        </div>
+
+        <button id="btnLimpiar" class="btn-limpiar">LIMPIAR CAMPOS</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

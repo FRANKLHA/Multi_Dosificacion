@@ -1,0 +1,112 @@
+:root {
+  --celeste-sc: #87CEEB; /* Celeste Sporting Cristal */
+  --azul-sc: #004da0;
+  --blanco: #ffffff;
+  --dorado: #d4af37;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--celeste-sc);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  color: #333;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 15px;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  margin: 10px;
+}
+
+header {
+  text-align: center;
+  border-bottom: 3px solid var(--azul-sc);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+h1 { color: var(--azul-sc); margin: 0; font-size: 1.4rem; text-transform: uppercase; }
+p { margin: 5px 0 0; font-weight: bold; color: var(--azul-sc); }
+
+.resistencia-selector {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.btn-res {
+  background: var(--blanco);
+  border: 2px solid var(--celeste-sc);
+  color: var(--azul-sc);
+  padding: 10px 2px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-res.active {
+  background: var(--azul-sc);
+  color: var(--blanco);
+  border-color: var(--dorado);
+}
+
+.input-card {
+  background: var(--blanco);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 2px solid var(--azul-sc);
+}
+
+label { display: block; margin-bottom: 5px; font-size: 0.85rem; font-weight: bold; color: var(--azul-sc); }
+
+input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid var(--celeste-sc);
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #111;
+  outline: none;
+  background: transparent;
+}
+
+.resultados-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.res-item {
+  background: var(--blanco);
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.res-item.full { grid-column: span 2; background: #f0f9ff; }
+
+.btn-limpiar {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  background: var(--azul-sc);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #003366;
+}
+
+.btn-limpiar:active { transform: translateY(2px); box-shadow: 0 2px 0 #003366; }
